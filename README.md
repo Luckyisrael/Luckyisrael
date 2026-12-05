@@ -17,7 +17,7 @@
    ifies on a real device, ships signed APKs.
    - **Stackfront** *(source-available)* — infrastructure for Shopify mobile apps: .NET 10 platform API, headless React Native SDK on npm, embedded Shopify admin app, MCP server. → 
    [docs.stackfront.digital](https://docs.stackfront.digital)
-   - **DayPass** — x402/USDC payments so AI agents can buy metered API access. Wallet-as-account, settled on Base.
+   - **[DayPass](https://github.com/Luckyisrael/DayPass)** — x402/USDC payments so AI agents can buy metered API access. Wallet-as-account, settled on Base.
 
    ---
  
