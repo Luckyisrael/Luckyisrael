@@ -1,6 +1,6 @@
  
    <h1 align="center">Hey, Lucky Israel👋 Here</h1>
-   <h3 align="center">Backend & Platform Engineer — Go · Distributed Systems · Agentic Infrastructure</h3>
+   <h3 align="center">Backend & Platform Engineer | Distributed Systems · Go · .NET · Cloud Infrastructure</h3>
  
    <p align="center">
       I build platforms end-to-end: APIs, background jobs, orchestration,
