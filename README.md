@@ -3,9 +3,8 @@
    <h3 align="center">Backend & Platform Engineer — Go · Distributed Systems · Agentic Infrastructure</h3>
  
    <p align="center">
-     I build platforms and the infrastructure around AI agents.<br/>
-     Currently: <b>Talon</b> — an AI app factory with a sandboxed agent harness,<br/>
-     verification ladder, live device control, and on-chain billing.
+      I build platforms end-to-end: APIs, background jobs, orchestration,
+  and the infrastructure underneath them.
    </p>
  
    ---
